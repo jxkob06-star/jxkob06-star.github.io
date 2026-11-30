@@ -1,0 +1,37 @@
+@font-face { font-family: "Montserrat"; src: url("Montserrat-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("Montserrat-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+:root { --bg:#0E1726; --bg2:#18263D; --karte:#1F3150; --rand:#2C426A; --akzent:#FFC93C; --text:#FFFFFF; --leise:#B4C1D6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(var(--bg), var(--bg2)) fixed; color: var(--text);
+  font: 17px/1.65 system-ui, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, .brand span { font-family: Montserrat, system-ui, sans-serif; line-height: 1.25; }
+h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 800; margin: 0 0 1rem; }
+h2 { font-size: 1.35rem; font-weight: 700; margin: 2.4rem 0 .6rem; color: var(--akzent); }
+h3 { font-size: 1.05rem; font-weight: 700; margin: 1.4rem 0 .3rem; }
+a { color: var(--akzent); }
+a:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
+.bar { max-width: 60rem; margin: 0 auto; padding: .9rem 1.2rem; display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: center; }
+header { border-bottom: 1px solid var(--rand); }
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--text); font-size: 1.05rem; }
+.brand span { font-weight: 800; }
+.brand img { border-radius: 8px; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+nav a, .lang { text-decoration: none; }
+nav a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+.lang { margin-left: auto; border: 1px solid var(--rand); border-radius: 999px; padding: .15rem .8rem; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.2rem 3rem; }
+main.breit { max-width: 60rem; }
+footer { border-top: 1px solid var(--rand); color: var(--leise); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--akzent); color: #000; padding: .4rem .8rem; }
+.leise { color: var(--leise); }
+.karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 14px; padding: 1rem 1.2rem; margin: 1rem 0; }
+.gitter { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin: 1rem 0; }
+.gitter .karte { margin: 0; }
+.karte h3 { margin-top: 0; }
+.tag { display: inline-block; font-size: .8rem; font-weight: 700; color: #0E1726; background: var(--akzent); border-radius: 999px; padding: .05rem .6rem; }
+.tag.geplant { background: var(--rand); color: var(--text); }
+.knopf { display: inline-block; background: var(--akzent); color: #0E1726; font-weight: 700; text-decoration: none; border-radius: 999px; padding: .6rem 1.3rem; }
+ol, ul { padding-left: 1.3rem; }
+li { margin: .3rem 0; }
+address { font-style: normal; }
